@@ -27,7 +27,7 @@ reason is unfinished.
 1. Directions you explore differ on **at least three of the six axes**. A different adjective for the
    same thing is not a difference: "warm cream" and "soft linen" grounds are the same position.
 2. Each direction's positions trace back to Positioning. At least one direction **challenges** a convention
-   that Positioning marks Challenge. If Positioning marks no convention Challenge, say why in the Decisions log.
+   that Positioning marks Challenge. If Positioning marks no convention Challenge, say why under Decisions and open questions.
 3. Directions must answer the same brief. A direction that ignores the page's one job, the audience or a value
    doesn't count toward the 2–3.
 4. Write each direction's `Distinct on:` line naming the axes where it differs from the others. Fewer than
@@ -55,7 +55,7 @@ render's count is the one that decides.
 
 - **4 or more markers = the house style.** It may be selected only when Positioning requires it. Name the
   convention marked Adopt, or the perception quality, that this look serves, and explain why a different
-  position on at least two marker axes would serve the brand worse. Record this in the Decisions log as
+  position on at least two marker axes would serve the brand worse. Record this on the Selected direction's House style line as
   `House style kept because <reason>`.
 - Otherwise move at least two marked axes to a position the brief supports, and record what changed.
 - **At least one explored direction scores 3 or fewer**, so the choice is a real one.

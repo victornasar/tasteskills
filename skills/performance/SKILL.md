@@ -22,7 +22,7 @@ If this is empty, measure the current project's main pages and fix the biggest p
 - `interaction` decides the loading and feedback states; this skill makes the real waits short and the
   perceived ones shorter.
 - `images` decides what images show; this skill delivers them efficiently. `fonts` chooses the faces and
-  says to self-host and subset; this skill loads them without shift.
+  says to self-host them; this skill subsets them and loads them without shift.
 - `motion` decides what moves; this skill keeps it smooth.
 
 ## Principles

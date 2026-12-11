@@ -141,7 +141,7 @@ to widen what you consider, not as a menu.
 - Considered and rejected: <approach> because <…>
 ```
 
-When working inside `taste`, put this plan in the Layout or Other decisions part of `DIRECTION.md`.
+When working inside `taste`, put this plan in the Composition part of `DIRECTION.md`.
 
 ### 5. Build
 
