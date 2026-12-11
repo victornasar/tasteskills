@@ -44,7 +44,7 @@ owner decides and the other refers to it, so the skills don't repeat each other.
 
 | Skill | Owns | Covers |
 | --- | --- | --- |
-| [`taste`](skills/taste/SKILL.md) | What should this site feel like, and why? | The design director. Reads the brief and the brand's positioning, writes a short `DIRECTION.md`, hands each area to the skills below, builds, and critiques the render against the direction |
+| [`taste`](skills/taste/SKILL.md) | What should this site feel like, and why? | The design director. Reads the brief and the brand's positioning, writes a short `DIRECTION.md`, hands each area to the skills below, builds, critiques the render against the direction, and writes the user's corrections back into it so the next session doesn't repeat them |
 
 **The page: what it says and how it looks**
 
@@ -180,6 +180,10 @@ Keep the boundaries. Each `SKILL.md` has a "Where this sits" section naming what
 neighbours. If new advice belongs to another skill, put it there and refer to it, rather than repeating it. A new
 skill needs its own question in the tables above; if it doesn't have one, it's probably a section of an existing
 skill. Keep `SKILL.md` short enough to use while coding, and put depth in `references/`.
+
+After editing, run `/doctor prompt-audit skills` in Claude Code. It catches cross-references that have drifted
+(a skill pointing at a section, rule or file that has moved) and instructions written for older models. Review
+its proposed diff before applying it.
 
 ## License
 
